@@ -9,3 +9,10 @@ Basic Feature Goals:
 * Dowsing Machine (find items)
 * Change primary Pokemon
 
+Advanced Feature Improvements:
+
+* Evolution
+* Trainer Battles / Gyms
+* PC Sync (External DB storage) *Technical implementation challenge, but not necessary for design. Web UI for viewing and doing additional actions with your team. Separate project entirely...
+* Link Battles
+* Link Trades
