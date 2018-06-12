@@ -2,7 +2,7 @@ Welcome to the Pokewalker-Android wiki!
 
 Basic Feature Goals:
 
-* Select a Starter Pokemon (Charmander, Bulbasaur, Squirtle, Pikachu)
+* Select a Starter Pokemon (Charmander, Bulbasaur, Squirtle, Pikachu, Eevee)
 * Location selection
 * Pedometer and currency
 * Pokemon Encounters (battle and catch)
